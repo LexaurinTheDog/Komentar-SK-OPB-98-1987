@@ -30,6 +30,14 @@ Odsek 3 určuje **obsahové náležitosti** oznámenia: pri priznaní údaj, od 
 
 Odseky 4 a 5 zakladajú povinnosti organizácie **z úradnej moci**: zvýšenie podľa § 5 ods. 4 zabezpečí aj bez žiadosti pri každom novopriznávanom príspevku, ak sú jej známe skutočnosti preukazujúce oprávnenosť, a ročnú valorizáciu podľa § 5 ods. 9 vykoná pri všetkých novopriznávaných aj vyplácaných príspevkoch. Podľa odseku 6 sa na oznámenie o valorizácii primerane použijú odseky 2 a 3.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžk/8/2016](https://obcan.justice.sk/content/public/item/af2de310-88cc-485b-8ce4-33c482ab6e3a) — 16. 1. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Sžk-8-2016.md)
+  > „Najvyšší súd je toho názoru, že odporcu možno považovať za správny orgán, keďže mu zákon č. 98/1987 Zb. zveruje rozhodovanie o priznaní resp. nepriznaní osobitného príspevku, pričom sa jedná o rozhodovanie v oblasti verejnej správy, vzhľadom k tomu, že zákon č. 98/1987 Zb. je právnou normou verejného práva.“
+  >
+  > „Najvyšší súd nemá pochybnosť o tom, že v danom prípade nejde o spor vyplývajúci z pracovnoprávneho vzťahu, aj keď s pracovnoprávnym vzťahom súvisí. Príspevok sa poskytuje z verejných zdrojov (finančné prostriedky poskytuje Ministerstvo), o žiadostiach o jeho poskytnutie rozhoduje subjekt určený ministerstvom.“
+  *Poznámka:* Rozhodnutie bolo vydané podľa Občianskeho súdneho poriadku; subjekt určovala vyhláška č. 244/2009 Z. z.
+
 ### § 7 — Zmeny v poskytovaní osobitného príspevku
 
 **Znenie predpisu:**
@@ -169,3 +177,9 @@ Druhá veta vymedzuje, **kedy** môže oprávnený návrh na súde uplatniť: ak
 Výpočet situácií pokrýva všetky typy oznámení podľa § 6 a § 7; pri nečinnosti organizácie chráni oprávneného dvojmesačná lehota. Na strane organizácie zákon osobitnú predbežnú podmienku pre vymáhanie preplatkov podľa § 12 a § 13 neupravuje.
 
 Príklad: Žiadateľ podá žiadosť o zvýšenie príspevku podľa § 5 ods. 4 a organizácia do dvoch mesiacov nedoručí žiadne oznámenie. Žiadateľ môže priamo podať návrh na súd.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžk/8/2016](https://obcan.justice.sk/content/public/item/af2de310-88cc-485b-8ce4-33c482ab6e3a) — 16. 1. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Sžk-8-2016.md)
+  > „Z citovaného ustanovenia zákona vyplýva, že oprávnená osoba (žiadateľ o poskytnutie príspevku) má právo domáhať sa, aby v jej veci rozhodol súd, ak s oznámením (rozhodnutím) odporcu nesúhlasí. Zákon výslovne neustanovuje, či vo veci je prípustné odvolanie alebo iný opravný prostriedok, ustanovuje možnosť uplatnenia návrhu na súd.“
+  *Poznámka:* Rozhodnutie vychádza z Občianskeho súdneho poriadku (konanie o opravných prostriedkoch podľa § 250l a nasl. O.s.p.); od 1. 7. 2016 upravuje správne súdnictvo Správny súdny poriadok.

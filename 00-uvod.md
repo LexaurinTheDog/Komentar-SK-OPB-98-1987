@@ -36,7 +36,7 @@ V konsolidovanom znení sa nenachádzajú § 15 a § 18. Konsolidované znenie o
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256 zdrojového HTML (súbor `sources/verification.json` v pracovnom adresári); nie je ručne upravované. Poznámky pod čiarou sa uvádzajú pri ustanoveniach, ku ktorým patria. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára. Iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný zákon alebo jeho poznámky pod čiarou. Príklady sú fiktívne a slúžia len na ilustráciu výkladu.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256 zdrojového HTML (súbor `sources/verification.json` v pracovnom adresári); nie je ručne upravované. Poznámky pod čiarou sa uvádzajú pri ustanoveniach, ku ktorým patria. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný zákon alebo jeho poznámky pod čiarou. Príklady sú fiktívne a slúžia len na ilustráciu výkladu.
 
 ## Licencia a výhrada
 
